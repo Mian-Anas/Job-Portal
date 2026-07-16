@@ -1,0 +1,27 @@
+# User Uploads (Ignore all uploaded files, but keep directory structure)
+/companyProject/uploads/photos/*
+!/companyProject/uploads/photos/.gitkeep
+
+/companyProject/uploads/resumes/*
+!/companyProject/uploads/resumes/.gitkeep
+
+# Temp / Scratch files
+/companyProject/scratch/
+/tempCodeRunnerFile.python
+*.pyc
+__pycache__/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
